@@ -241,13 +241,13 @@ function App() {
 
       <img
         className="hero-monument"
-        src="/monument.png"
+        src="/img/monument.png"
         alt="monument"
       />
 
       <img
         className="hero-portrait"
-        src="/profile.png"
+        src="/img/profile.png"
         alt={profile.name}
       />
 
