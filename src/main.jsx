@@ -3,6 +3,8 @@ import { useState, useEffect, useRef } from "react";
 import { createRoot } from 'react-dom/client';
 import { ArrowUpRight, Mail, Linkedin, Github } from 'lucide-react';
 import './styles.css';
+import profileimg from '/img/profile.png'
+import monumentimg from '/img/monument.png'
 
 const profile = {
   name: 'Suraj Kumar',
@@ -241,13 +243,13 @@ function App() {
 
       <img
         className="hero-monument"
-        src="/img/monument.png"
+        src={monumentimg}
         alt="monument"
       />
 
       <img
         className="hero-portrait"
-        src="/img/profile.png"
+        src={profileimg}
         alt={profile.name}
       />
 
