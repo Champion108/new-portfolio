@@ -78,9 +78,10 @@ const sections = [
     heading: 'A few things I’ve worked on',
     body: 'A selection of product, data and development explorations. Each is an opportunity to learn something new.',
     projects: [
-      ['Banking & Product Analytics', 'Exploring product journeys, digital engagement and analytics opportunities across corporate banking experiences.'],
-      ['Fraud Detection Analysis', 'A machine-learning project focused on evaluating fraud detection in a highly imbalanced transaction dataset.'],
-      ['Financial Markets Dashboard', 'A data analysis project comparing risk and return across Indian banking stocks using Python and Power BI.']
+      ['Indian Banking Sector Risk and Resilience Analysis', 'Collected and analysed OLHCV data for bank stocks to study the risk-adjusted returns individually and categorically (PSUs v/s Private). Compared the stock resilience and recovery during 2008 and 2020 market crash.','https://github.com/Champion108/Indian-Banking-Sector-Risk-and-Resilience-Analysis'],
+      ['UPI journey Analysis', 'Analysed the user journeys for UPI module through adobe analytics to identify key drop-off points. Performed root cause analysis and implemented corrective actions to improve visibility and conversion.','#'],
+      ['Japan Tourism Website', 'An interactive tourism website inspired by "Incredible India website" designed to showcase destinations and experiences across Japan through beautiful pictures and highlights.','https://github.com/Champion108/tourJapan'],
+      ['Kanban board', 'Created a classic Kanbad board to dynamically fetch the to-do tasks for users, which can be grouped by priority, users, and status, sorted as per priority or title','https://github.com/Champion108/front-end'],
     ]
   },
   {
@@ -173,8 +174,8 @@ function Section({ section }) {
 
         {section.projects && (
           <div className="project-list">
-            {section.projects.map(([name, description]) => (
-              <article className="project-card" key={name}>
+            {section.projects.map(([name, description, link]) => (
+              <article className="project-card" onClick={() => link && window.open(link, '_blank')} key={name}>
                 <h4>{name}</h4>
                 <p>{description}</p>
               </article>
